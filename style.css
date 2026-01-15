@@ -1,0 +1,113 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f3f8f4;
+  color: #1b3b2f;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #1b3b2f;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  background-color: #2e5c46;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background-color: #3d7b5c;
+}
+
+.produtos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.produto {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.3s;
+}
+
+.produto:hover {
+  transform: scale(1.03);
+}
+
+.produto img {
+  width: 100%;
+  border-radius: 12px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.produto h2 {
+  margin: 0.8rem 0 0.4rem;
+  color: #1b3b2f;
+}
+
+.produto .preco {
+  font-weight: bold;
+  color: #2e5c46;
+}
+
+button {
+  background-color: #2e5c46;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #3d7b5c;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #1b3b2f;
+  color: white;
+  margin-top: 2rem;
+}
+
+.carrinho-container {
+  padding: 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+
+th, td {
+  border-bottom: 1px solid #ddd;
+  padding: 0.8rem;
+  text-align: center;
+}
+
+.resumo {
+  text-align: right;
+}

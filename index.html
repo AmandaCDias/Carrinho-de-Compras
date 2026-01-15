@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Armazém dos Sabonetes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Armazém dos Sabonetes</h1>
+    <nav>
+      <a href="carrinho.html" class="btn-carrinho">🛒 Ver Carrinho</a>
+    </nav>
+  </header>
+
+  <main class="produtos-container">
+    <div class="produto">
+      <img src="fotoSaboneteDeLavanda.jpeg" alt="Sabonete de Lavanda">
+      <h2>Sabonete de Lavanda</h2>
+      <p class="preco">R$ 12,00</p>
+      <button onclick="adicionarAoCarrinho('Sabonete de Lavanda', 12)">Adicionar ao Carrinho</button>
+    </div>
+
+    <div class="produto">
+      <img src="fotoSaboneteDeMel.jpeg" alt="Sabonete de Mel">
+      <h2>Sabonete de Mel</h2>
+      <p class="preco">R$ 15,00</p>
+      <button onclick="adicionarAoCarrinho('Sabonete de Mel', 15)">Adicionar ao Carrinho</button>
+    </div>
+
+    <div class="produto">
+      <img src="fotoSaboneteDeAloeVera.jpeg" alt="Sabonete de AloeVera">
+      <h2>Sabonete de AloeVera</h2>
+      <p class="preco">R$ 14,00</p>
+      <button onclick="adicionarAoCarrinho('Sabonete de Argila', 14)">Adicionar ao Carrinho</button>
+    </div>
+
+    <div class="produto">
+      <img src="fotoSaboneteDeRosas.jpeg" alt="Sabonete de Rosas">
+      <h2>Sabonete de Rosas</h2>
+      <p class="preco">R$ 16,00</p>
+      <button onclick="adicionarAoCarrinho('Sabonete de Rosas', 16)">Adicionar ao Carrinho</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>Armazém dos Sabonetes
+      <br>
+      © 2025 Armazém dos Sabonetes - Todos os direitos reservados
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

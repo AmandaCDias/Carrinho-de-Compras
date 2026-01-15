@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seu Carrinho</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛒 Seu Carrinho</h1>
+    <nav>
+      <a href="index.html" class="btn-voltar">⬅ Voltar à Loja</a>
+    </nav>
+  </header>
+
+  <main class="carrinho-container">
+    <table id="tabela-carrinho">
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Preço</th>
+          <th>Quantidade</th>
+          <th>Total</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="resumo">
+      <h2 id="total-geral">Total: R$ 0,00</h2>
+      <button onclick="finalizarCompra()">Finalizar Compra</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>Obrigado por comprar conosco!
+     <br>
+      © 2025 Armazém dos Sabonetes - Todos os direitos reservados
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
